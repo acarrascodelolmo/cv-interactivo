@@ -49,19 +49,24 @@
   "objetivo": "Desarrollar una carrera de largo recorrido en banca.",
   "consultas_guiadas": [
     {
-      "id": "programacion",
-      "pregunta": "¿Qué experiencia tienes en programación e IA?",
-      "respuesta": "Curso el último año de Data Science y tengo formación en análisis de datos. Mi CV recoge Excel avanzado y Bloomberg Terminal. No detalla lenguajes de programación ni proyectos específicos de IA."
+      "id": "iniciativa",
+      "pregunta": "¿Qué ejemplos muestran que Álvaro toma la iniciativa?",
+      "respuesta": "En el **Observatorio de Salud**, Álvaro coordinó jornadas con ponentes, patrocinadores y equipos de distintas disciplinas. Como **auxiliar de congresos**, resolvió incidencias durante los eventos. Son dos ejemplos de su capacidad para organizarse y actuar cuando surge un imprevisto."
     },
     {
-      "id": "tecnica",
-      "pregunta": "¿Cómo abordarías la captación de un cliente de banca privada?",
-      "respuesta": "Caso ilustrativo. Una persona tiene su patrimonio repartido entre varias entidades. Se explican el diagnóstico inicial, la revisión de posiciones, la propuesta y el acompañamiento en el alta y el seguimiento."
+      "id": "idiomas",
+      "pregunta": "¿En qué idiomas puede comunicarse Álvaro con un cliente?",
+      "respuesta": "Su lengua materna es el **español**. Tiene un **C1 de inglés acreditado por IELTS Academic**, que le permite desenvolverse en conversaciones profesionales. Su nivel de **italiano es básico**. Durante su Erasmus cursó Business Administration en la Sapienza de Roma."
     },
     {
-      "id": "disponibilidad",
-      "pregunta": "¿Cuál es tu disponibilidad actual?",
-      "respuesta": "Estoy cursando el último año de Data Science. Mi CV no especifica una jornada ni una fecha de incorporación. Puedes escribirme para concretarlo."
+      "id": "analisis",
+      "pregunta": "¿Cómo aplica el análisis financiero al trato con clientes?",
+      "respuesta": "Durante sus prácticas en **Renta 4 Banco**, colaboró en el seguimiento de carteras de inversión y en la preparación de informes y propuestas para reuniones con **clientes de alto patrimonio**."
+    },
+    {
+      "id": "equipo",
+      "pregunta": "¿Qué experiencia tiene coordinando equipos?",
+      "respuesta": "Como **entrenador de fútbol base**, planificó y dirigió sesiones y trabajó la motivación de los jugadores. En el **Observatorio de Salud**, coordinó a equipos multidisciplinares y ponentes para organizar jornadas y congresos."
     }
   ],
   "ejemplo_comercial": "Caso ilustrativo. Una persona tiene su patrimonio repartido entre varias entidades. Se explican el diagnóstico inicial, la revisión de posiciones, la propuesta y el acompañamiento en el alta y el seguimiento."
